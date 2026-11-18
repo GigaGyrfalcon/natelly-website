@@ -30,6 +30,13 @@ module.exports = {
       priority: "0.9",
     },
     {
+      url: "https://natelly.com/equilibrium.html",
+      title: "Equilibrium: Stone Balance",
+      description: "A calm physics puzzle with a campaign, daily puzzles, and a free-play sandbox.",
+      changefreq: "weekly",
+      priority: "0.9",
+    },
+    {
       url: "https://natelly.com/contact.html",
       title: "Contact Natelly",
       description: "Project, partnership, sponsorship, and support contact details.",

@@ -384,6 +384,11 @@ h3 {
   color: #6550c9;
 }
 
+.project-kicker.in-development {
+  background: rgba(212, 168, 60, 0.16);
+  color: #8a6a14;
+}
+
 .project-kicker.upcoming {
   background: rgba(255, 157, 113, 0.16);
   color: #b7653f;
