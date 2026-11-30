@@ -1,8 +1,8 @@
 ---
 layout: page.njk
-title: "Equilibrium: Stone Balance Privacy Policy (Draft) | Natelly"
-description: "Draft privacy policy for Equilibrium: Stone Balance, a mobile game by Natelly that is in development."
-footerTitle: "Equilibrium Privacy Policy (Draft)"
+title: "Equilibrium: Stone Balance Privacy Policy | Natelly"
+description: "Privacy policy for Equilibrium: Stone Balance, a mobile game by Natelly."
+footerTitle: "Equilibrium Privacy Policy"
 canonicalPath: /privacy-equilibrium.html
 robots: "noindex,follow,max-image-preview:large"
 includeWebPageSchema: false
@@ -14,19 +14,19 @@ ogImageAlt: "Equilibrium: Stone Balance privacy policy social preview."
   <section class="page-title">
     <div class="site-shell page-title-grid">
       <div class="page-title-copy">
-        <span class="eyebrow">Privacy Policy · Draft</span>
+        <span class="eyebrow">Privacy Policy</span>
         <h1>Equilibrium: Stone Balance Privacy Policy</h1>
         <p>
-          This draft explains how information is stored, processed, used, and
-          shared in connection with Equilibrium: Stone Balance, a mobile game
-          by Natelly that is still in development.
+          This privacy policy explains how information is stored, processed,
+          used, and shared in connection with Equilibrium: Stone Balance, a
+          mobile game by Natelly.
         </p>
       </div>
       <div class="page-title-aside" aria-hidden="true">
         <div class="aside-panel soft"></div>
         <div class="aside-card top">
-          <strong>Draft status</strong>
-          <p>The app has not been released. This policy will be confirmed before launch.</p>
+          <strong>Policy scope</strong>
+          <p>This page covers the current app release and the services used to operate it.</p>
         </div>
         <div class="aside-card bottom">
           <strong>Questions</strong>
@@ -38,18 +38,8 @@ ogImageAlt: "Equilibrium: Stone Balance privacy policy social preview."
 
   <section class="section">
     <div class="site-shell privacy-copy surface">
-      <span class="mini-label">Draft dated</span>
-      <p>November 18, 2026</p>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="site-shell privacy-copy surface">
-      <h2>Draft Notice</h2>
-      <p>This is a draft. Equilibrium is not yet available on the App Store, and some release details, including which
-        backup, purchase, and leaderboard services will be switched on in the first version, are still being confirmed.
-        This page describes how the app is designed to work in its first release. Natelly will finalize it, remove
-        anything that does not ship, and update the date before the app is published.</p>
+      <span class="mini-label">Effective date</span>
+      <p>November 30, 2026</p>
     </div>
   </section>
 
@@ -75,20 +65,26 @@ ogImageAlt: "Equilibrium: Stone Balance privacy policy social preview."
   <section class="section">
     <div class="site-shell privacy-copy surface">
       <h2>Anonymous Player ID And Backup</h2>
-      <p>To support backup, sync, and purchase verification, the app is designed to create an anonymous player account
-        through Supabase, our database provider. This does not require a username, password, or profile details, but
-        it does create a persistent player ID. When the backup service is on, the app sends your progress (level
-        records, Nugget history, collected themes, and settings) to Supabase so it can be restored and kept in sync.</p>
+      <p>To support backup, sync, and purchase verification, the app creates an anonymous player account through
+        Supabase, our database provider, the first time it goes online. This does not require a username, password, or
+        profile details, but it does create a persistent player ID. While you are online, the app backs up your progress
+        (level records and stars, daily puzzle results, Nugget history, and collected themes) to Supabase so it can be
+        restored and kept in sync. We also record when you first and last used the game, which lets us remove inactive
+        accounts.</p>
+      <p>Natelly’s games share one Supabase backend. Each game keeps its data separately, and one game cannot read
+        another game’s data.</p>
       <p>You can optionally choose Back up with Apple in Settings so your progress can follow you to a new iPhone. We
         ask Apple for no name and no email. We receive Apple’s opaque user identifier and, so we can revoke the link
-        when you delete your account, a token that we store encrypted.</p>
+        when you delete your account, a token that we store encrypted. Apple gives Natelly the same identifier in each
+        of our games, so if you use Sign in with Apple in more than one Natelly game, those games use the same player
+        account while keeping their data separate.</p>
     </div>
   </section>
 
   <section class="section">
     <div class="site-shell privacy-copy surface">
       <h2>In-App Purchases</h2>
-      <p>The app is designed to offer optional purchases handled by Apple through the App Store: packs of Nuggets
+      <p>The app offers optional purchases handled by Apple through the App Store: packs of Nuggets
         (in-game currency) and a one-time Remove Ads purchase. We do not receive your payment card or billing
         information. The app sends the signed transaction from Apple to our Supabase verification service and stores
         purchase records, such as the product, transaction ID, purchase environment, and your anonymous player ID, so
@@ -100,9 +96,9 @@ ogImageAlt: "Equilibrium: Stone Balance privacy policy social preview."
   <section class="section">
     <div class="site-shell privacy-copy surface">
       <h2>Ads</h2>
-      <p>The app uses Google AdMob to show banner and interstitial ads in menus and between levels, and optional
-        rewarded ads that you choose to watch for Nuggets. Ads are never shown during a puzzle in progress or during the
-        first lessons. When ads are requested or shown, Google and its partners may process information such as
+      <p>The app uses Google AdMob to show occasional interstitial ads between levels, a banner on the level map when
+        it is turned on, and optional rewarded ads that you choose to watch for Nuggets. Ads are never shown during a
+        puzzle in progress or during the first lessons. When ads are requested or shown, Google and its partners may process information such as
         device and advertising identifiers (if you allow tracking), IP address, approximate location, and ad
         interaction, diagnostic, and performance data under their own terms.</p>
       <p>For rewarded ads, the app gives Google our anonymous player ID and a reward reference so Google can confirm to
@@ -170,10 +166,13 @@ ogImageAlt: "Equilibrium: Stone Balance privacy policy social preview."
       <h2>Data Retention And Deletion</h2>
       <p>Game data stored on your device stays there until you reset progress in Settings or delete the app. Backup data
         stays on our servers until you delete your account. Anonymous player accounts that have been inactive for 180
-        days and have no purchases are designed to be deleted automatically.</p>
+        days and have no purchases are deleted automatically.</p>
       <p>You can delete your account in the app under Settings, then Delete account. This removes your backup, your
         player ID, and any link to Apple from our servers, and your game stays on your iPhone until you delete the app.
-        Purchase records are kept without your player ID after deletion so refunds and accounting remain possible. You
+        If the same player account is also used by another Natelly game (see Sign in with Apple above), deleting it in
+        Equilibrium removes Equilibrium’s data and revokes Equilibrium’s access to your Apple sign-in, while the account
+        and its Apple sign-in stay for that other game until you delete it there. Purchase records are kept without your player ID after deletion so refunds and accounting
+        remain possible. You
         can also ask us to delete your data by contacting <a href="mailto:info@natelly.com">info@natelly.com</a>. Crash
         reports are kept by Sentry for a limited time.</p>
     </div>
@@ -191,8 +190,8 @@ ogImageAlt: "Equilibrium: Stone Balance privacy policy social preview."
   <section class="section">
     <div class="site-shell privacy-copy surface">
       <h2>Changes To This Policy</h2>
-      <p>We will replace this draft with a final policy before the app is published, and we may update that policy as the
-        app, its services, or legal requirements change. We will update the date shown on this page when we do.</p>
+      <p>We may update this policy from time to time as the app, its services, or legal requirements change. When we do,
+        we will update the effective date shown on this page.</p>
     </div>
   </section>
 
