@@ -1,34 +1,10 @@
-<footer class="footer">
-  <div class="site-shell footer-bar">
-    <span>{{ footerTitle }}</span>
-    <div>
-      {% if activeNav == 'home' %}
-        <a href="./index.html#projects">Projects</a>
-        <span> · </span>
-        <a href="./careers.html">Careers</a>
-        <span> · </span>
-        <a href="./contact.html">Contact</a>
-      {% elif activeNav == 'careers' %}
-        <a href="./index.html">Home</a>
-        <span> · </span>
-        <a href="./index.html#projects">Projects</a>
-        <span> · </span>
-        <a href="./contact.html">Contact</a>
-      {% elif activeNav == 'contact' %}
-        <a href="./index.html">Home</a>
-        <span> · </span>
-        <a href="./index.html#projects">Projects</a>
-        <span> · </span>
-        <a href="./careers.html">Careers</a>
-      {% else %}
-        <a href="./index.html">Home</a>
-        <span> · </span>
-        <a href="./index.html#projects">Projects</a>
-        <span> · </span>
-        <a href="./careers.html">Careers</a>
-        <span> · </span>
-        <a href="./contact.html">Contact</a>
-      {% endif %}
-    </div>
+<footer class="site-footer">
+  <div class="site-shell site-footer-inner">
+    <a class="site-wordmark" href="./index.html" aria-label="Natelly home">natelly<span aria-hidden="true"></span></a>
+    <nav class="site-nav" aria-label="Footer">
+      <a href="./careers.html"{% if activeNav == 'careers' %} aria-current="page"{% endif %}>Careers</a>
+      <a href="./contact.html"{% if activeNav == 'contact' %} aria-current="page"{% endif %}>Contact</a>
+      <a href="mailto:info@natelly.com">info@natelly.com</a>
+    </nav>
   </div>
 </footer>

@@ -2,5 +2,7 @@
 layout: base.njk
 ---
 {% include "header.njk" %}
-{{ content | safe }}
+<div id="main-content" tabindex="-1">
+  {{ content | safe }}
+</div>
 {% include "footer.njk" %}

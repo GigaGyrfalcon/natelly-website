@@ -3,7 +3,7 @@ module.exports = {
   url: "https://natelly.com",
   email: "info@natelly.com",
   description:
-    "Natelly is a small company building people-first digital products, including mobile games, habit apps, community ideas, and conversation-focused projects.",
+    "Natelly is a two-person studio making games and exploring new ways for people to help each other and connect.",
   defaultOgImage: "/assets/social/natelly-og.png",
   defaultOgImageAlt:
     "Natelly social preview featuring the company name and a summary of its people-first digital products.",
@@ -11,7 +11,7 @@ module.exports = {
     {
       url: "https://natelly.com/",
       title: "Natelly",
-      description: "Company overview and project directory.",
+      description: "Natelly’s released games and the projects the studio is exploring.",
       changefreq: "weekly",
       priority: "1.0",
     },

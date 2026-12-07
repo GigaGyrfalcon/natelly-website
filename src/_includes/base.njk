@@ -11,6 +11,7 @@
     {% set resolvedRobots = robots or "index,follow,max-image-preview:large" %}
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#faf8f1" />
     <title>{{ title }}</title>
     <meta name="description" content="{{ description }}" />
     <meta name="robots" content="{{ resolvedRobots }}" />
@@ -35,6 +36,12 @@
     <meta name="twitter:image" content="{{ resolvedOgImage }}" />
     <meta name="twitter:image:alt" content="{{ resolvedOgImageAlt }}" />
     <link rel="stylesheet" href="./styles.css" />
+    {% if sampleCss %}<style>
+      {{ sampleCss | safe }}
+    </style>{% endif %}
+    {% if redirectTo %}
+      <meta http-equiv="refresh" content="0; url={{ redirectTo }}" />
+    {% endif %}
     {% if includeWebPageSchema != false %}
       <script type="application/ld+json">
         {

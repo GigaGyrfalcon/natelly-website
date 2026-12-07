@@ -1,0 +1,35 @@
+---
+layout: page.njk
+activeNav: games
+---
+<main>
+  <section class="game-hero site-shell">
+    <div class="game-intro">
+      <h1>{{ gameName }}</h1>
+      <p class="lead">{{ gameIntro }}</p>
+      <div class="actions">
+        <a class="button primary" href="{{ appStoreUrl }}">Download on the App Store</a>
+        <a href="{{ privacyPath }}">Privacy policy</a>
+      </div>
+    </div>
+    <div class="game-hero-images">
+      {% for image in heroImages %}
+        <img src="{{ image.src }}" alt="{{ image.alt }}" width="{{ image.width }}" height="{{ image.height }}" {% if loop.first %}fetchpriority="high"{% endif %}>
+      {% endfor %}
+    </div>
+  </section>
+
+  {{ content | safe }}
+
+  <section class="content-section" aria-labelledby="game-support-title">
+    <div class="site-shell">
+      <div class="support-row section-rule">
+        <div>
+          <h2 id="game-support-title">Game support</h2>
+          <p>For help with {{ gameName }}, email <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p>
+        </div>
+        <a href="{{ privacyPath }}">Privacy policy</a>
+      </div>
+    </div>
+  </section>
+</main>

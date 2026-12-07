@@ -9,17 +9,6 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("src/favicon.ico");
   eleventyConfig.addPassthroughCopy("src/apple-touch-icon.png");
 
-  // Standalone HTML files with inline CSS — copy without template processing
-  eleventyConfig.addPassthroughCopy("src/templates-index.html");
-  eleventyConfig.addPassthroughCopy("src/theme-profiles.html");
-  eleventyConfig.addPassthroughCopy("src/template-01-modern-hospitality.html");
-  eleventyConfig.addPassthroughCopy("src/template-02-play-loop.html");
-  eleventyConfig.addPassthroughCopy("src/template-03-kind-current.html");
-  eleventyConfig.addPassthroughCopy("src/template-04-rally-room.html");
-
-  // Redirect page — copy as-is
-  eleventyConfig.addPassthroughCopy("src/projects.html");
-
   return {
     htmlTemplateEngine: "njk",
     dir: {
