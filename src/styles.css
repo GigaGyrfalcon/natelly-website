@@ -352,27 +352,93 @@ img {
   color: inherit;
 }
 
-.home-animations,
+.home-animations {
+  --cream: #fff7df;
+  --coral: #ff8062;
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  align-items: center;
+  gap: 2rem;
+  margin-block: 1.75rem;
+  padding: 2.5rem clamp(1.25rem, 5vw, 4rem);
+  border-radius: 1rem;
+  background: #000271;
+  color: var(--cream);
+  text-wrap: balance;
+}
+
+/* Keep the flipbook and wordmark centered within the wide channel banner. */
+.home-animations h2 img {
+  width: min(100%, 21rem);
+  height: auto;
+  aspect-ratio: 2.7;
+  object-fit: cover;
+  margin: -0.75rem 0 0.5rem -0.625rem;
+  mask-image: linear-gradient(transparent, black 8% 90%, transparent),
+    linear-gradient(90deg, transparent, black 3% 97%, transparent);
+  mask-composite: intersect;
+}
+
+.shorts-link {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  justify-self: center;
+  width: min(100%, 17rem);
+  right: 0.375rem;
+  text-decoration: none;
+  border-radius: 0.75rem;
+}
+
+.shorts-rays {
+  position: absolute;
+  width: 2.5rem;
+  right: -3rem;
+  top: -1.25rem;
+  color: var(--coral);
+}
+
+.shorts-link img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1.12;
+  object-fit: cover;
+  object-position: center 29%;
+  border: 0.25rem solid var(--cream);
+  border-radius: 0.75rem;
+  transform: rotate(-3deg);
+  box-shadow: 0.45rem 0.45rem var(--coral), 0.85rem 0.85rem var(--cream);
+}
+
+.shorts-link .button {
+  position: relative;
+  margin-top: -1rem;
+  color: #040939;
+  background: var(--coral);
+  border: 2px solid currentColor;
+  border-radius: 2rem;
+  box-shadow: 0 0.2rem #040939;
+  font-size: 0.875rem;
+}
+
+.shorts-link:hover .button,
+.shorts-link:focus-visible .button {
+  background: var(--cream);
+}
+
+.shorts-link:focus-visible {
+  outline-color: var(--cream);
+  outline-offset: 1.25rem;
+}
+
 .newsletter {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 0.95fr);
   align-items: center;
   gap: 0.875rem 2rem;
-}
-
-.home-animations {
-  margin-top: 1.75rem;
-}
-
-.home-animations .button {
-  justify-self: start;
-}
-
-.newsletter {
   padding-top: 1.25rem;
 }
 
-.home-animations p,
 .newsletter p,
 .support-row p,
 .text-grid p {
@@ -623,6 +689,18 @@ img {
   border-radius: 0.75rem;
 }
 
+@media (max-width: 56rem) {
+  .shorts-rays {
+    display: none;
+  }
+
+  .shorts-link .button {
+    gap: 0.375rem;
+    padding-inline: 0.5rem;
+    font-size: 0.8125rem;
+  }
+}
+
 @media (max-width: 42rem) {
   .home-hero,
   .game-hero,
@@ -634,6 +712,14 @@ img {
 
   .home-feature-image {
     aspect-ratio: 1.72;
+  }
+
+  .home-animations {
+    padding-block: 2rem;
+  }
+
+  .home-animations h2 img {
+    margin-inline: auto;
   }
 
   .game-hero-images img {
