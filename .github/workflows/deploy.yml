@@ -3,6 +3,9 @@ name: Deploy to GitHub Pages
 on:
   push:
     branches: [main]
+  schedule:
+    - cron: "17,47 * * * *"
+  workflow_dispatch:
 
 env:
   FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: "true"
@@ -19,31 +22,43 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    outputs:
+      deploy: ${{ steps.videos.outputs.deploy }}
     steps:
       - name: Checkout
         uses: actions/checkout@v5
 
+      - name: Refresh Natelly Animations from YouTube
+        id: videos
+        run: python3 scripts/refresh_videos.py
+
       - name: Configure GitHub Pages
+        if: steps.videos.outputs.deploy == 'true'
         uses: actions/configure-pages@v5
 
       - name: Setup Node.js
+        if: steps.videos.outputs.deploy == 'true'
         uses: actions/setup-node@v5
         with:
           node-version: "24"
           cache: "npm"
 
       - name: Install dependencies
+        if: steps.videos.outputs.deploy == 'true'
         run: npm ci
 
       - name: Build with Eleventy
+        if: steps.videos.outputs.deploy == 'true'
         run: npm run build
 
       - name: Upload artifact
+        if: steps.videos.outputs.deploy == 'true'
         uses: actions/upload-pages-artifact@v4
         with:
           path: "_site"
 
   deploy:
+    if: needs.build.outputs.deploy == 'true'
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}

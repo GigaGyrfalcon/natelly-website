@@ -68,19 +68,38 @@ newsletterEmailId: mce-EMAIL-index
         <img src="./assets/home/natelly-animations.jpg" alt="Natelly Animations" width="1707" height="282">
       </h2>
       <p>One member of the Natelly team makes these original shorts from start to finish using 2D animation software they built themselves. They voice the characters, too. More animation experiments are on the way.</p>
-    </div>
-    <a class="shorts-link" href="https://www.youtube.com/@NatellyAnimations">
-      <svg class="shorts-rays" aria-hidden="true" viewBox="0 0 48 44" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="7">
-        <path d="M5 21 13 5m6 24 19-14m-12 24 17-1"/>
-      </svg>
-      <img src="./assets/home/the-return-desk.jpg" alt="" width="405" height="720" loading="lazy">
-      <span class="button">
+      <a class="button shorts-link" href="https://www.youtube.com/@NatellyAnimations">
         <svg aria-hidden="true" width="20" height="14" viewBox="0 0 20 14" fill="currentColor">
           <path fill-rule="evenodd" d="M10 0C1 0 0 0 0 7s1 7 10 7 10 0 10-7-1-7-10-7ZM8 4v6l5-3Z"/>
         </svg>
         Watch Shorts on YouTube <span aria-hidden="true">↗</span>
-      </span>
-    </a>
+      </a>
+    </div>
+    <div class="shorts-gallery" role="group" aria-label="Latest videos">
+      {% for video in videos %}
+        <a class="shorts-poster" href="https://youtu.be/{{ video.id | escape }}"
+          data-video="{{ video.id | escape }}" data-short="{{ video.short | escape }}"
+          data-title="{{ video.title | escape }}"
+          aria-label="Play {{ video.title | escape }}">
+          <img src="https://i.ytimg.com/vi/{{ video.id | escape }}/{% if video.short %}sardefault{% else %}hqdefault{% endif %}.jpg"
+            width="405" height="720" loading="lazy" alt="">
+          {% set parts = video.title.split(" | ") %}
+          <span>{{ parts[0] | escape }}{% if parts.length > 1 %}<small>{{ parts.slice(1).join(" | ") | escape }}</small>{% endif %}</span>
+        </a>
+      {% endfor %}
+    </div>
+    <dialog class="shorts-player" aria-labelledby="video-title">
+      <form method="dialog">
+        <h3 id="video-title"></h3>
+        <button aria-label="Close video" autofocus>×</button>
+      </form>
+      <div class="video-frame"></div>
+      <div class="video-actions">
+        <a href="https://www.youtube.com/@NatellyAnimations">YouTube <span aria-hidden="true">↗</span></a>
+        <button type="button" aria-live="polite">Copy link</button>
+      </div>
+    </dialog>
+    <script src="./assets/home/animations.js" type="module"></script>
   </section>
 
   {% include "newsletter.njk" %}
