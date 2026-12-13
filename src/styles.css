@@ -352,23 +352,27 @@ img {
   color: inherit;
 }
 
+.home-animations,
 .newsletter {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 0.95fr);
   align-items: center;
   gap: 0.875rem 2rem;
-  padding-top: 1.25rem;
 }
 
-#projects + .content-section {
+.home-animations {
   margin-top: 1.75rem;
 }
 
-#projects + .content-section .newsletter {
-  border-top: 0;
-  padding-top: 0;
+.home-animations .button {
+  justify-self: start;
 }
 
+.newsletter {
+  padding-top: 1.25rem;
+}
+
+.home-animations p,
 .newsletter p,
 .support-row p,
 .text-grid p {
@@ -622,6 +626,7 @@ img {
 @media (max-width: 42rem) {
   .home-hero,
   .game-hero,
+  .home-animations,
   .newsletter,
   .text-grid {
     grid-template-columns: minmax(0, 1fr);
