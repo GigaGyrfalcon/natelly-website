@@ -592,14 +592,51 @@ body:has(.shorts-player[open]) {
   border-radius: 0.4375rem;
 }
 
+.tapestry-art .game-hero-images {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(0.625rem, 1.5vw, 1rem);
+  padding: clamp(0.75rem, 2vw, 1.5rem);
+}
+
+.tapestry-art a {
+  cursor: zoom-in;
+}
+
 .tapestry-art .game-hero-images img {
-  width: 46%;
+  width: 100%;
 }
 
 .tapestry-art figcaption {
   margin-top: 0.5rem;
   font-size: 0.8125rem;
   text-align: center;
+}
+
+.loom-viewer {
+  border: 0;
+  padding: 0;
+  border-radius: 0.75rem;
+  background: var(--paper);
+}
+
+.loom-viewer::backdrop {
+  background: rgb(12 20 16 / 85%);
+}
+
+.loom-viewer img {
+  width: auto;
+  max-height: calc(94dvh - 2.75rem);
+}
+
+.loom-viewer button {
+  width: 100%;
+  min-height: 2.75rem;
+  border: 0;
+  font: inherit;
+  color: var(--green);
+  background: var(--paper);
+  cursor: pointer;
 }
 
 .game-features,

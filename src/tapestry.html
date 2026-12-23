@@ -8,7 +8,7 @@ canonicalPath: /tapestry.html
 schemaGameName: Tapestry
 schemaGameGenres:
   - Puzzle game
-schemaGameImage: /assets/tapestry/landscape-woven.webp
+schemaGameImage: /assets/tapestry/landscape-loom.webp
 newsletterEmailId: mce-EMAIL-tapestry
 ---
 
@@ -25,12 +25,20 @@ newsletterEmailId: mce-EMAIL-tapestry
     </div>
     <figure class="tapestry-art">
       <div class="game-hero-images">
-        <img src="./assets/tapestry/landscape.jpg" alt="An abstract landscape in flowing layers of turquoise, gold and deep green" width="640" height="648" fetchpriority="high">
-        <img src="./assets/tapestry/landscape-woven.webp" alt="The same landscape woven in blocky rows of colored yarn" width="1024" height="1024">
+        <a href="./assets/tapestry/landscape-loom.webp" aria-label="Enlarge the Landscape loom">
+          <img src="./assets/tapestry/landscape-loom.webp" alt="Blue yarn stretches from a hook above the basket to the current row of Landscape on the wooden loom." width="1170" height="2532" fetchpriority="high">
+        </a>
+        <a href="./assets/tapestry/red-apple-loom.webp" aria-label="Enlarge the Red Apple loom">
+          <img src="./assets/tapestry/red-apple-loom.webp" alt="A red apple takes shape on the loom. Green yarn waits on a hook for the leaf, with four balls to choose from below." width="1170" height="2532">
+        </a>
       </div>
-      <figcaption><cite>Landscape</cite> by <a href="https://teaokro.com/silk-fusion/">Tea Okropiridze</a>, in silk and yarn</figcaption>
+      <figcaption>Select either loom for a closer look.</figcaption>
     </figure>
   </section>
+  <dialog class="loom-viewer" aria-label="Full loom screenshot">
+    <form method="dialog"><button autofocus>Close</button></form>
+  </dialog>
+  <script src="./assets/tapestry/loom.js" type="module"></script>
 
   <section class="content-section site-shell" aria-labelledby="gameplay-title">
     <div class="game-features section-rule">
@@ -50,7 +58,7 @@ newsletterEmailId: mce-EMAIL-tapestry
         </article>
         <article>
           <h3>Choose your next pattern</h3>
-          <p>Explore flower patterns, Roman mosaics and a collection based on the textile art of Tea Okropiridze.</p>
+          <p>Explore flower patterns, Roman mosaics and a collection based on the textile art of <a href="https://teaokro.com/silk-fusion/">Tea Okropiridze</a>, including <cite>Landscape</cite>.</p>
         </article>
       </div>
     </div>
