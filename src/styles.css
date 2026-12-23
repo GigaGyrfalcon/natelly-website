@@ -281,7 +281,7 @@ img {
 
 .game-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 1.0625rem;
   margin-top: 0.9375rem;
 }
@@ -592,6 +592,16 @@ body:has(.shorts-player[open]) {
   border-radius: 0.4375rem;
 }
 
+.tapestry-art .game-hero-images img {
+  width: 46%;
+}
+
+.tapestry-art figcaption {
+  margin-top: 0.5rem;
+  font-size: 0.8125rem;
+  text-align: center;
+}
+
 .game-features,
 .section-heading,
 .support-row {
@@ -773,6 +783,10 @@ body:has(.shorts-player[open]) {
 }
 
 @media (max-width: 56rem) {
+  .game-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
   .home-animations {
     grid-template-columns: minmax(0, 1fr);
     padding-block: 2rem;

@@ -7,7 +7,7 @@ eleventyExcludeFromCollections: true
 {% for item in site.indexablePages %}
   <url>
     <loc>{{ item.url }}</loc>
-    <lastmod>2026-04-03</lastmod>
+    <lastmod>{{ item.lastmod or "2026-04-03" }}</lastmod>
     <changefreq>{{ item.changefreq }}</changefreq>
     <priority>{{ item.priority }}</priority>
   </url>
